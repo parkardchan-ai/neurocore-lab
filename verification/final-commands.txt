@@ -1,0 +1,36 @@
+FINAL validation after explicit BufWriter flush and two boundary/causality tests
+Host: x86_64-pc-windows-gnu; Rust 1.91.1
+CARGO_HOME=<workspace>/work/rust-cargo
+RUSTUP_HOME=<workspace>/work/rust-toolchains
+CARGO_TARGET_DIR=<workspace>/work/toolchain-target
+TEMP=<workspace>/work/toolchain-temp
+TMP=<workspace>/work/toolchain-temp
+PATH prepended only in command process: <workspace>/work/rust-cargo/bin
+CARGO_TARGET_AARCH64_UNKNOWN_LINUX_MUSL_LINKER=rust-lld
+
+cargo fmt --manifest-path outputs/neurocore-lab/Cargo.toml --all  exit 0
+outputs/neurocore-lab/scripts/verify.ps1                        exit 0
+  cargo fmt --all -- --check                                   PASS
+  cargo clippy --locked --offline --all-targets -- -D warnings  PASS
+  cargo test --locked --offline                               20 unit + 3 integration PASS
+  cargo test --release --locked --offline                     20 unit + 3 integration PASS
+  two release --ticks 20 runs vs fixture and each other        PASS
+cargo check --all-targets --target aarch64-unknown-linux-gnu --locked --offline  exit 0
+cargo build --release --target aarch64-unknown-linux-musl --locked --offline    exit 0
+
+C:/Program Files/Git/bin/bash.exe -n ./outputs/neurocore-lab/scripts/verify.sh            exit 0
+C:/Program Files/Git/bin/bash.exe -n ./outputs/neurocore-lab/scripts/verify-container.sh  exit 0
+Only syntax checked; shell scripts were not executed.
+Git Bash required an approved unrestricted retry after Windows blocked its startup.
+
+work/toolchain-compose/docker-compose.exe -f outputs/neurocore-lab/compose.yaml config --quiet  exit 0
+Docker Compose version v2.40.3; no engine/container execution.
+
+Final ARM64 binary: outputs/neurocore-lab/artifacts/neurocore-lab-linux-arm64
+ELF64 little-endian AArch64 (machine183); no PT_INTERP, no PT_DYNAMIC
+626112 bytes
+SHA256 e6c3b393ffa3adb6f4bad85167f9b2eb64d90b2ffa99a95ef115bf03133d5994
+Not executed on ARM64.
+
+Some Windows incremental-cache hard-link attempts fell back to copying with compiler
+warnings. Every final validation command exited zero; no source/lint errors occurred.

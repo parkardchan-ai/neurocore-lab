@@ -1,0 +1,37 @@
+name: NeuroCore foundation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: ubuntu-24.04
+            machine: x86_64
+          - runner: ubuntu-24.04-arm
+            machine: aarch64
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Confirm native runner and install pinned compiler
+        shell: bash
+        run: |
+          test "$(uname -m)" = "${{ matrix.machine }}"
+          rustup toolchain install 1.91.1 --profile minimal --component rustfmt --component clippy
+          rustc --version --verbose
+          docker version
+          docker compose version
+      - name: Unit tests, lints, release and golden trace
+        run: bash scripts/verify.sh
+      - name: Build native container (also runs Rust tests)
+        run: docker compose -p neurocore-lab-v01-ci build
+      - name: Verify real runtime isolation, resource limits and trace
+        run: bash scripts/verify-container.sh

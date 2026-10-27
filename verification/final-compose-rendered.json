@@ -1,0 +1,42 @@
+{
+  "name": "neurocore-lab-v01",
+  "services": {
+    "neurocore": {
+      "build": {
+        "context": "C:\\Users\\User\\Documents\\Codex\\2026-10-27\\referenced-chatgpt-conversation-this-is-an\\outputs\\neurocore-lab",
+        "dockerfile": "Dockerfile"
+      },
+      "cap_drop": [
+        "ALL"
+      ],
+      "cpus": 0.5,
+      "command": [
+        "--ticks",
+        "20"
+      ],
+      "entrypoint": null,
+      "image": "neurocore-lab:0.1.0",
+      "labels": {
+        "traefik.enable": "false"
+      },
+      "logging": {
+        "driver": "json-file",
+        "options": {
+          "max-file": "2",
+          "max-size": "1m"
+        }
+      },
+      "mem_limit": "134217728",
+      "memswap_limit": "134217728",
+      "network_mode": "none",
+      "pids_limit": 32,
+      "read_only": true,
+      "restart": "no",
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "stop_grace_period": "10s",
+      "user": "65532:65532"
+    }
+  }
+}

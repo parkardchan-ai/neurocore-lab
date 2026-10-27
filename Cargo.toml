@@ -1,0 +1,16 @@
+[package]
+name = "neurocore-lab"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.91"
+description = "Deterministic integer SNN reference simulator"
+publish = false
+
+[dependencies]
+
+[profile.release]
+overflow-checks = true
+lto = "thin"
+
+[lints.rust]
+unsafe_code = "forbid"

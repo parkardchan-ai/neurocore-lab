@@ -1,0 +1,17 @@
+    Checking neurocore-lab v0.1.0 (C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\outputs\neurocore-lab)
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\aarch64-unknown-linux-gnu\debug\incremental\neurocore_lab-0w6ixdbduyxgb\s-hnl8ibsl7z-0o1ep8i-working`
+
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\aarch64-unknown-linux-gnu\debug\incremental\neurocore_lab-0k9b9q5127fpd\s-hnl8ibst6x-1nsbj6q-working`
+
+warning: `neurocore-lab` (lib) generated 1 warning
+warning: `neurocore-lab` (lib test) generated 1 warning
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\aarch64-unknown-linux-gnu\debug\incremental\neurocore_lab-2vnymtdbgmov1\s-hnl8ibwqjo-1f5q8kx-working`
+
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\aarch64-unknown-linux-gnu\debug\incremental\cli-141alze3f9z1j\s-hnl8ibwy9r-0f759vx-working`
+
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\aarch64-unknown-linux-gnu\debug\incremental\neurocore_lab-1d9avjg8634cw\s-hnl8ibx63z-1jj3txe-working`
+
+warning: `neurocore-lab` (test "cli") generated 1 warning
+warning: `neurocore-lab` (bin "neurocore-lab" test) generated 1 warning
+warning: `neurocore-lab` (bin "neurocore-lab") generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.45s

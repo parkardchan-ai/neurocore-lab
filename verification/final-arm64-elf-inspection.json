@@ -1,0 +1,9 @@
+{
+  "magic": "7F-45-4C-46",
+  "elfClass": 2,
+  "machine": 183,
+  "interpreter": false,
+  "dynamic": false,
+  "bytes": 626112,
+  "sha256": "e6c3b393ffa3adb6f4bad85167f9b2eb64d90b2ffa99a95ef115bf03133d5994"
+}

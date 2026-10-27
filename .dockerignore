@@ -1,0 +1,12 @@
+.git
+.github
+target
+artifacts
+work
+outputs
+*.zip
+*.tar
+*.tar.gz
+.env
+.env.*
+evidence

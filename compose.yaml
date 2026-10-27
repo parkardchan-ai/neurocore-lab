@@ -1,0 +1,25 @@
+name: neurocore-lab-v01
+services:
+  neurocore:
+    image: ${NEUROCORE_IMAGE:-neurocore-lab:0.1.0}
+    build:
+      context: .
+    command: ["--ticks", "20"]
+    network_mode: none
+    user: "65532:65532"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    cpus: 0.5
+    mem_limit: 128m
+    memswap_limit: 128m
+    pids_limit: 32
+    restart: "no"
+    stop_grace_period: 10s
+    labels:
+      traefik.enable: "false"
+    logging:
+      driver: json-file
+      options:
+        max-size: "1m"
+        max-file: "2"

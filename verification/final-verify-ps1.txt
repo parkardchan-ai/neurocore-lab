@@ -1,0 +1,131 @@
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\debug\incremental\neurocore_lab-06756yd3xtkow\s-hnl8hm19qj-1ocji42-working`
+
+warning: `neurocore-lab` (lib) generated 1 warning
+    Checking neurocore-lab v0.1.0 (C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\outputs\neurocore-lab)
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\debug\incremental\neurocore_lab-0ad72orye8cmw\s-hnl8hqv1a8-10x846u-working`
+
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\debug\incremental\neurocore_lab-2dbotvjn8pa9b\s-hnl8hqvvdv-0kmmb6n-working`
+
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\debug\incremental\neurocore_lab-2y2idzy3no0hq\s-hnl8hqwe3t-15wv16u-working`
+
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\debug\incremental\cli-3hhp34ahatw2t\s-hnl8hqx2mj-0rwr9qh-working`
+
+warning: `neurocore-lab` (bin "neurocore-lab") generated 1 warning
+warning: `neurocore-lab` (bin "neurocore-lab" test) generated 1 warning
+warning: `neurocore-lab` (test "cli") generated 1 warning
+warning: `neurocore-lab` (lib test) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.44s
+   Compiling neurocore-lab v0.1.0 (C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\outputs\neurocore-lab)
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\debug\incremental\neurocore_lab-2gh9ev394bh0a\s-hnl8hr9erg-1f81p3f-working`
+
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\debug\incremental\neurocore_lab-0fz407u1dg44r\s-hnl8hr99ve-0dg9pjr-working`
+
+warning: `neurocore-lab` (lib) generated 1 warning
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\debug\incremental\neurocore_lab-24311uhaq44u3\s-hnl8hrrbf6-0ygr3hl-working`
+
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\debug\incremental\cli-2jb8zgh4xrnpg\s-hnl8hrrkh6-08xka94-working`
+
+warning: hard linking files in the incremental compilation cache failed. copying files instead. consider moving the cache directory to a file system which supports hard linking in session dir `\\?\C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\debug\incremental\neurocore_lab-2levzo9yruqkx\s-hnl8hrrtc8-0sy90jz-working`
+
+warning: `neurocore-lab` (bin "neurocore-lab" test) generated 1 warning
+warning: `neurocore-lab` (lib test) generated 1 warning
+warning: `neurocore-lab` (test "cli") generated 1 warning
+warning: `neurocore-lab` (bin "neurocore-lab") generated 1 warning
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.99s
+     Running unittests src\lib.rs (C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\debug\deps\neurocore_lab-1f7e4aa0eb6c926d.exe)
+
+running 20 tests
+test lif::tests::extreme_inputs_saturate_without_wrapping ... ok
+test lif::tests::leak_and_threshold_reset ... ok
+test lif::tests::leak_is_relative_to_rest ... ok
+test lif::tests::refractory_skips_exactly_configured_ticks ... ok
+test lif::tests::invalid_configs_rejected ... ok
+test network::tests::invalid_topology_and_input_rejected ... ok
+test network::tests::topology_order_does_not_change_replay ... ok
+test network::tests::aggregate_before_clamp_and_threshold ... ok
+test lif::tests::inhibitory_leak_truncates_toward_zero ... ok
+test network::tests::delayed_chain_and_inhibitory_feedback ... ok
+test network::tests::positive_delay_self_loop_is_causal ... ok
+test router::tests::capacity_and_time_errors_preserve_state ... ok
+test router::tests::invalid_capacity_rejected ... ok
+test lif::tests::zero_refractory_allows_consecutive_spikes ... ok
+test network::tests::delayed_tick_overflow_rolls_back ... ok
+test router::tests::last_representable_tick_then_terminal_state ... ok
+test network::tests::queue_overflow_rolls_back_entire_tick ... ok
+test router::tests::sequence_overflow_is_explicit ... ok
+test router::tests::total_order_and_duplicate_preservation ... ok
+test synapse::tests::signed_weights_and_positive_delay ... ok
+
+test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs (C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\debug\deps\neurocore_lab-96b868bc600a54fb.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\cli.rs (C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\debug\deps\cli-f270b759ba7d9b7e.exe)
+
+running 3 tests
+test demo_matches_golden_and_repeats_byte_for_byte ... ok
+test default_help_and_version_work ... ok
+test invalid_arguments_fail_without_partial_output ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.87s
+
+   Doc-tests neurocore_lab
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling neurocore-lab v0.1.0 (C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\outputs\neurocore-lab)
+    Finished `release` profile [optimized] target(s) in 9.20s
+     Running unittests src\lib.rs (C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\release\deps\neurocore_lab-c006cfe691940b9f.exe)
+
+running 20 tests
+test lif::tests::extreme_inputs_saturate_without_wrapping ... ok
+test lif::tests::inhibitory_leak_truncates_toward_zero ... ok
+test lif::tests::invalid_configs_rejected ... ok
+test lif::tests::leak_is_relative_to_rest ... ok
+test router::tests::invalid_capacity_rejected ... ok
+test network::tests::positive_delay_self_loop_is_causal ... ok
+test lif::tests::refractory_skips_exactly_configured_ticks ... ok
+test network::tests::aggregate_before_clamp_and_threshold ... ok
+test network::tests::delayed_chain_and_inhibitory_feedback ... ok
+test network::tests::delayed_tick_overflow_rolls_back ... ok
+test lif::tests::leak_and_threshold_reset ... ok
+test network::tests::queue_overflow_rolls_back_entire_tick ... ok
+test network::tests::topology_order_does_not_change_replay ... ok
+test router::tests::capacity_and_time_errors_preserve_state ... ok
+test network::tests::invalid_topology_and_input_rejected ... ok
+test lif::tests::zero_refractory_allows_consecutive_spikes ... ok
+test router::tests::last_representable_tick_then_terminal_state ... ok
+test router::tests::sequence_overflow_is_explicit ... ok
+test router::tests::total_order_and_duplicate_preservation ... ok
+test synapse::tests::signed_weights_and_positive_delay ... ok
+
+test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\main.rs (C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\release\deps\neurocore_lab-8a69ea09ea863275.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\cli.rs (C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\work\toolchain-target\release\deps\cli-adb8f09522711e92.exe)
+
+running 3 tests
+test demo_matches_golden_and_repeats_byte_for_byte ... ok
+test default_help_and_version_work ... ok
+test invalid_arguments_fail_without_partial_output ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.21s
+
+   Doc-tests neurocore_lab
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+PASS: formatting, lint, debug/release tests, golden trace, repeatability

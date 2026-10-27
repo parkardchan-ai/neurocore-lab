@@ -1,0 +1,2 @@
+   Compiling neurocore-lab v0.1.0 (C:\Users\User\Documents\Codex\2026-10-27\referenced-chatgpt-conversation-this-is-an\outputs\neurocore-lab)
+    Finished `release` profile [optimized] target(s) in 6.41s
